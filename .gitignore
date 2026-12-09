@@ -40,3 +40,6 @@ user_guide_src/cilexer/pycilexer.egg-info/*
 !.env.example
 
 # Local database configuration (optional)
+
+# Database dump
+application/database/*.sql
